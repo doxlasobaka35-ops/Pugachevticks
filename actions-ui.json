@@ -1,0 +1,15 @@
+﻿[
+  {"type":"click","selector":".tab[data-cat=\"drinks\"]"},
+  {"type":"click","selector":"[data-id=\"cola\"] [data-var=\"1\"]"},
+  {"type":"assert","selector":"[data-id=\"cola\"] .js-price","property":"text","equals":"166 ₽"},
+  {"type":"click","selector":"[data-id=\"cola\"] .add"},
+  {"type":"click","selector":"#cartBtn"},
+  {"type":"assert","selector":"#cartList .ci-name","property":"text","equals":"Кола · 500 мл"},
+  {"type":"click","selector":"#submitBtn"},
+  {"type":"assert","selector":"#fName","property":"class","equals":"field invalid"},
+  {"type":"fill","selector":"#name","value":"Александр"},
+  {"type":"fill","selector":"#phone","value":"+7 900 111-22-33"},
+  {"type":"fill","selector":"#address","value":"ул. Топорковская, 4, кв. 12"},
+  {"type":"click","selector":"#submitBtn"},
+  {"type":"assert","selector":"#eConsent","property":"class","equals":"consent-err show"}
+]
